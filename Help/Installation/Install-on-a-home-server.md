@@ -165,7 +165,7 @@ done
 # The log viewer's sign-in: user "admin" with a random password, shown once below.
 if [ ! -s dozzle_users.yml ]; then
   DOZZLE_PASSWORD=$(openssl rand -base64 18)
-  DOZZLE_IMAGE=amir20/dozzle:v11.4.2@sha256:08cd5230e21e364241f3dcf26191f293166f7835654eb7e41168b9c685f0947b
+  DOZZLE_IMAGE=amir20/dozzle:v11.5.0@sha256:74600d62dd73a72a5d36fbd0c98af649203df921d74310b7ed383ef63392358e
   docker pull -q "$DOZZLE_IMAGE" >/dev/null
   docker run --rm "$DOZZLE_IMAGE" generate admin --password "$DOZZLE_PASSWORD" > dozzle_users.yml
   echo

@@ -3,7 +3,7 @@
 Nuggets backs up its database and your uploaded files, encrypted with
 [age](https://age-encryption.org) to your own **backup keys**: the server can't open the
 backups it makes, and only your private keys can. Set up backups under
-**Settings → Database Backup**.
+**Settings → Backups**.
 
 ## Pages
 

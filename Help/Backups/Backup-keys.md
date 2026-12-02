@@ -55,7 +55,7 @@ backups, so treat the whole file like the master password to your finances.
 The easiest way, on Windows, macOS or Linux alike: the key pair is made inside your browser,
 and only the public key is sent to the server.
 
-1. Sign in as a deployment admin and open **Settings → Database Backup**.
+1. Sign in as a deployment admin and open **Settings → Backups**, on its **Keys** tab.
 2. Under **Backup keys**, choose **Make a key here**.
 3. Give it a name that says where you'll keep it, such as *Password manager*.
 4. Leave **Post-quantum (recommended)** selected (see [§9](#9-post-quantum-or-classic-hardware-keys)
@@ -85,7 +85,7 @@ The steps are the same everywhere:
    later.
 2. Make the key file: `age-keygen -pq -o nuggets-backup-key.txt`
 3. Print its public key: `age-keygen -y nuggets-backup-key.txt`
-4. In Nuggets, under **Backup keys**, choose **Add a public key**, give it a name, paste the
+4. In Nuggets (**Settings → Backups**, **Keys** tab), under **Backup keys**, choose **Add a public key**, give it a name, paste the
    public key (the whole `age1pq1…` line), and choose **Add key**. Confirm your password or
    passkey.
 5. The key shows as **not checked** until you prove the private key matches it: choose
@@ -237,7 +237,7 @@ in a vault you can't open is a lost key.
 
 Once or twice a year, and after moving a key somewhere new:
 
-1. **Settings → Database Backup → Backup keys → Check a key**, and choose the key file (or
+1. **Settings → Backups → Keys → Check a key**, and choose the key file (or
    paste the key). It says which backup key it is, and marks it **checked**. Nothing is sent.
 2. **Verify a recent backup** with that key: choose **Verify** on a backup in *Backup history*.
    Nuggets restores it into a scratch database, checks it and throws the copy away, while
